@@ -46,7 +46,7 @@
     let closed_sdo_block = true;
 
     let cookie_type = "rootmoodle";
-    if (location.host !== 'test-new-edu.saby.ru') {
+    if (location.host !== 'test-new-edu.saby.ru' && location.host !== 'new-edu.saby.ru') {
         cookie_type = "rootsabyenglish";
     }
 
